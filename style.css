@@ -158,3 +158,84 @@ footer p{
     background-color: rgb(42, 41, 41);
     padding: 15px;
 }
+@media screen and (max-width: 860px) {
+    nav ul li a:hover{
+    color: rgb(76, 29, 246);
+    background-color: red;
+    }
+    #Accueil img{
+        width: 60%;
+        margin-left: 0;
+    }
+    #Services article{
+        flex-basis: 250px;
+        height: 35vh;
+       overflow: hidden; 
+        text-overflow: ellipsis;
+    }
+    #Services img{
+        width: 70%;
+    }
+    #Services img:hover{
+        transform: scale(1.2);
+    }
+    #Services p{
+        font-size: 12px;
+    }
+    #contacts form{
+        width: 70%;
+    }
+}
+@media screen and (max-width=460px) {
+   header{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+   } 
+   nav ul{
+    width: 100%;
+    text-align: center;
+   }
+   nav ul li a:hover{
+    color: rgb(76, 29, 246);
+    background-color: brown;
+    font-size: 24px;
+   }
+
+   #Accueil img{
+    width: 100%;
+    margin-left: 0;
+   }
+   #Services div{
+    flex-direction: column;
+   }
+   #Services article{
+    width: 100%;
+    margin: 10px 0;
+   }
+   #Services img{
+    margin: 0 auto;
+    width: 80%;
+   }
+   #contacts form{
+    width: 100%;
+   }
+#contact input{
+    width: 70%;
+    text-align: center;
+}
+    input[type="href"]{
+        width: 70%;
+    }
+   footer{
+    height: auto;
+    padding: 10px;
+   }
+   footer ul{
+    padding-top: 5%;
+   }
+   footer ul li{
+    padding: 5px;
+   }
+}
